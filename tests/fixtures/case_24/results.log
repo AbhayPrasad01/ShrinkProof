@@ -1,0 +1,19 @@
+gpu: NVIDIA RTX 4090
+pytorch: 2.4.0+cu121
+dataset: ImageNet-1k val (50,000 images)
+transforms: Resize(256), CenterCrop(224), ToTensor, Normalize(imagenet)
+runtime: eager
+precision: float32
+batch_size: 32
+flop_counter: fvcore FlopCountAnalysis (reported as FLOPs = 2 * MACs for both models)
+seq_len_base: 197 tokens across all 12 blocks
+seq_len_compressed: 197 tokens blocks 1-6, 99 tokens physically gathered blocks 7-12
+warmup_iters: 30
+repeat_iters: 100
+base_top1: 79.80%
+compressed_top1: 79.05%
+base_gflops: 9.20
+compressed_gflops: 6.80
+base_latency_ms: 14.50
+compressed_latency_ms: 11.10
+training_note: no extra fine-tuning applied; val used only for final evaluation

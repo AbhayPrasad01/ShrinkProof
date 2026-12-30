@@ -1,0 +1,18 @@
+gpu: NVIDIA RTX 4090
+pytorch: 2.4.0+cu121
+dataset: ImageNet-1k val (50,000 images)
+runtime: eager
+precision: float32
+batch_size: 32
+warmup_iters: 30
+repeat_iters: 100
+dataloader_excluded: true
+base_top1: 82.10%
+pruned_top1: 81.40%
+base_latency_ms_mean: 22.80
+base_latency_ms_std: 0.21
+pruned_latency_ms_mean: 16.30
+pruned_latency_ms_std: 0.17
+base_state_dict_mb: 109.1
+pruned_state_dict_mb: 79.4
+training_note: 10 recovery epochs on train split disclosed; val used only for final evaluation

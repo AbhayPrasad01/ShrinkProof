@@ -1,0 +1,12 @@
+gpu: NVIDIA RTX 4090
+pytorch: 2.4.0+cu121
+dataset: ImageNet-1k val (50,000 images)
+runtime: eager
+precision: float32
+batch_size: 32
+base_top1: 76.10%
+fast_top1: 75.80%
+base_latency_ms: 18.40
+fast_latency_ms: 11.20
+base_state_dict_mb: 97.8
+fast_state_dict_mb: 68.5

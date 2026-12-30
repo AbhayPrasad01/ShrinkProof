@@ -1,0 +1,9 @@
+dataset: ImageNet-1k val (50,000 images)
+input_size: 260x260
+base_top1: 80.10%
+pruned_top1: 79.60%
+base_params_m: 9.1
+pruned_params_m: 3.6
+base_flops_g: 1.0
+pruned_flops_g: 0.4
+training_note: 10 recovery epochs on train split disclosed

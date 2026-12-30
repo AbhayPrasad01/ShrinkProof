@@ -1,0 +1,17 @@
+gpu: NVIDIA L4
+pytorch: 2.4.0+cu121
+dataset: ImageNet-1k val (50,000 images)
+runtime: eager
+precision: float32
+batch_size: 32
+warmup_iters: 25
+repeat_iters: 100
+teacher_top1: 73.30%
+student_top1: 70.95%
+teacher_latency_ms: 11.40
+student_latency_ms: 6.20
+teacher_state_dict_mb: 87.3
+student_state_dict_mb: 46.8
+teacher_flops_g: 3.68
+student_flops_g: 1.82
+training_note: student distilled 90 epochs on train split; teacher trained 90 epochs on train split; val only used for final evaluation

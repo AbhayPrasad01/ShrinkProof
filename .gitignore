@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+*.pt
+*.pth
+*.ckpt
+*.pkl
+.DS_Store
+Thumbs.db

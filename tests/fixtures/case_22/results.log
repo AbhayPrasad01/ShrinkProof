@@ -1,0 +1,15 @@
+hardware: Intel Xeon 8480+ (CPU, 16 threads)
+pytorch: 2.4.0
+backend: fbgemm
+dataset: ImageNet-1k val (50,000 images)
+calibration_split: train subset (1,024 images)
+batch_size: 16
+warmup_iters: 20
+repeat_iters: 100
+base_top1: 67.67%
+quant_top1: 66.52%
+base_latency_ms: 8.00
+quant_latency_ms: 5.00
+base_state_dict_mb: 10.2
+quant_state_dict_mb: 3.0
+training_note: no extra training; val never used for calibration or tuning

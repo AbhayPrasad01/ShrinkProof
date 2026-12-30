@@ -1,0 +1,16 @@
+hardware: Intel Xeon 8480+ (CPU, 16 threads)
+pytorch: 2.4.0
+backend: fbgemm
+calib_split: train_calib_1024 (from train)
+selection_split: val
+eval_split: test (50,000 images, evaluated once)
+batch_size: 16
+warmup_iters: 20
+repeat_iters: 100
+base_top1: 69.36%
+quant_top1: 68.50%
+base_latency_ms: 12.00
+quant_latency_ms: 6.40
+base_state_dict_mb: 9.2
+quant_state_dict_mb: 2.6
+training_note: no extra training; test split untouched during calibration and selection

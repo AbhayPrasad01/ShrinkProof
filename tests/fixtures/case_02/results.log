@@ -1,0 +1,15 @@
+gpu: NVIDIA A100-SXM4-40GB
+pytorch: 2.4.0+cu121
+dataset: ImageNet-1k val (50,000 images)
+runtime: eager
+precision: float32
+batch_size: 32
+warmup_iters: 30
+repeat_iters: 100
+base_top1: 71.88%
+small_top1: 69.80%
+base_latency_ms: 9.20
+small_latency_ms: 6.80
+base_state_dict_mb: 13.6
+small_state_dict_mb: 10.1
+training_note: both models trained 90 epochs on train split with same recipe; val never used for tuning

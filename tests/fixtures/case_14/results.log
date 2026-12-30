@@ -1,0 +1,16 @@
+gpu: NVIDIA RTX 4090
+pytorch: 2.4.0+cu121
+dataset: ImageNet-1k val (50,000 images)
+runtime: eager
+precision: float32
+batch_size: 32
+timing_method: torch.cuda.Event with synchronize
+warmup_iters: 30
+repeat_iters: 100
+base_top1: 74.40%
+pruned_top1: 73.70%
+base_latency_ms: 15.60
+pruned_latency_ms: 11.70
+base_state_dict_mb: 30.8
+pruned_state_dict_mb: 23.1
+training_note: 10 recovery epochs on train split disclosed; val never used for tuning

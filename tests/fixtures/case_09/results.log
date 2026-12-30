@@ -1,0 +1,11 @@
+hardware: Intel Xeon 8480+ (CPU, 16 threads)
+pytorch: 2.4.0
+dataset: ImageNet-1k test split (50,000 images)
+backend: fbgemm
+batch_size: 16
+base_top1: 76.10%
+quant_top1: 75.85%
+base_latency_ms: 42.00
+quant_latency_ms: 19.50
+base_state_dict_mb: 97.8
+quant_state_dict_mb: 26.2

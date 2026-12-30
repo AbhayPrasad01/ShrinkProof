@@ -1,0 +1,13 @@
+gpu: NVIDIA A100-40GB
+pytorch: 2.4.0+cu121
+dataset: ImageNet-1k val (50,000 images)
+runtime: eager
+precision: float32
+batch_size: 32
+base_top1: 81.10%
+pruned_top1: 80.35%
+base_compute_g: 35.1
+pruned_compute_g: 10.6
+base_latency_ms: 41.20
+pruned_latency_ms: 39.80
+token_policy: padded 197-token sequence with binary attention mask (tokens not dropped from tensor)

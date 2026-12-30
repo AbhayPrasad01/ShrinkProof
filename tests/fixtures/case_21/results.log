@@ -1,0 +1,9 @@
+base_hw: Intel Xeon CPU, FP32, batch_size=1, eager
+pruned_hw: NVIDIA A100-SXM4-80GB, FP16, batch_size=64, torch.compile(max-autotune)
+dataset: ImageNet-1k val (50,000 images)
+base_top1: 79.80%
+pruned_top1: 79.20%
+base_throughput_img_s: 28.0
+pruned_throughput_img_s: 4120.0
+base_state_dict_mb: 88.2
+pruned_state_dict_mb: 71.0
